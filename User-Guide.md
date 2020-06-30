@@ -1,7 +1,7 @@
 # Introduction
 In this section you will find information about all the [features of Duo Strength](#Features), including their behaviours and limitations, and an [FAQ](#FAQ).
 
-Duo Strength is a browser extension to improve the user interface [Duolingo language learning platform](https://www.duolingo.com/). At its core it adds a visual indication of hidden and removed details into your language tree and Duolingo interface itself, in particular the strength of each individual skill. Inspired by the user profile pages on the [duome unofficial streak hall of fame website](https://duome.eu/), Duo Strength gives a way to view much this information and more without needed to leave Duolingo or have two pages open.
+Duo Strength is a browser extension to improve the user interface [Duolingo language learning platform](https://www.duolingo.com/). At its core it adds a visual indication of hidden and removed details into your language tree and Duolingo interface itself, in particular the strength of each individual skill. Inspired by the user profile pages on the [duome unofficial streak hall of fame website](https://duome.eu/), Duo Strength gives a way to view much  of this information and more without needed to leave Duolingo or have two pages open.
 
 # Features
 * [[Strength Bars|User Guide: Strength Bars]]
